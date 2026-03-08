@@ -4437,7 +4437,7 @@ Object future_lab "Submerged Laboratory"
 
 Object lab_dispatch "dispatch log" future_lab
     with name 'dispatch' 'log' 'clipboard' 'ledger' 'manifest',
-         description "A waterlogged clipboard, still legible under the laminate. It's a dispatch log for the lab's crystalline processors. Most entries are routine -- serial numbers, calibration dates, recipient labs. But the final entry, in different handwriting, reads: ~UNIT 0001-ALPHA. DISPATCH TO: J. THYME, 12 PRAED STREET, LONDON. DISPATCH DATE: [ILLEGIBLE]. NOTE: INCLUDE BRASS HARNESS (SPEC ATTACHED). INCLUDE NOTE. DO NOT LOG SENDER.~ The rest of the page is water-damaged beyond reading.",
+         description "A waterlogged clipboard, still legible under the laminate. It's a dispatch log for the lab's crystalline processors. Most entries are routine -- serial numbers, calibration dates, recipient labs. But the final entry, in different handwriting, reads: ~UNIT 0001-ALPHA. DISPATCH TO: J. THYME, 14 PRAED STREET, LONDON. DISPATCH DATE: [ILLEGIBLE]. NOTE: INCLUDE BRASS HARNESS (SPEC ATTACHED). INCLUDE NOTE. DO NOT LOG SENDER.~ The rest of the page is water-damaged beyond reading.",
          initial "A clipboard floats near the cabinet, bumping gently against the wall.",
     has;
 
