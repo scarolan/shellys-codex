@@ -11,7 +11,7 @@ MAX_RUNTIME=1800  # 30 minutes
 CLAUDE_PID_FILE="/tmp/if-qa-shakedown-claude.pid"
 
 # Default game
-DEFAULT_GAME="$HOME/shellys-codex/neon-shadows/neon_shadows.z5"
+DEFAULT_GAME="$HOME/web-games/shellys-codex/neon-shadows/neon_shadows.z5"
 GAME="${1:-$DEFAULT_GAME}"
 
 # Derive paths
